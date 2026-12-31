@@ -1,9 +1,9 @@
-# Uncertainty calibration of a physics-informed thermal surrogate for laser-based powder bed fusion of metals
+# Uncertainty calibration of a physics-informed thermal surrogate for laser-based powder bed fusion of metals: shared ensemble bias and bias-corrected conformal prediction
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25828216.svg)](https://doi.org/10.5281/zenodo.25828216)
 
 Code, pre-registration records, reference fields, trained networks and result files for the article
-"Uncertainty calibration of a physics-informed thermal surrogate for laser-based powder bed fusion of metals" by T.S. Tamir, S.S. Akhtar, A.F.M. Arif, M. Nouioua, P.K.M. Parameswarappa, A.S. Lone (King Fahd
+"Uncertainty calibration of a physics-informed thermal surrogate for laser-based powder bed fusion of metals: shared ensemble bias and bias-corrected conformal prediction" by T.S. Tamir, S.S. Akhtar, A.F.M. Arif, M. Nouioua, P.K.M. Parameswarappa, A.S. Lone (King Fahd
 University of Petroleum and Minerals), Z. Shen and G. Xiong (Institute of Automation, Chinese Academy of Sciences).
 
 Every number, table and figure of the article is generated from the files in `results/` by the scripts listed below.
