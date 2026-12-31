@@ -2,7 +2,8 @@
 
 Code, pre-registration records, reference fields, trained networks and result files for the article
 "Shared ensemble offsets and calibrated intervals for a three-dimensional thermal surrogate of laser-based powder bed
-fusion of metals" (T.S. Tamir and A.S. Lone, King Fahd University of Petroleum and Minerals).
+fusion of metals" by T.S. Tamir, A.S. Lone, M. Nouioua, P.K.M. Parameswarappa, A.F.M. Arif, S.S. Akhtar (King Fahd
+University of Petroleum and Minerals), Z. Shen and G. Xiong (Institute of Automation, Chinese Academy of Sciences).
 
 Every number, table and figure of the article is generated from the files in `results/` by the scripts listed below.
 
