@@ -1,0 +1,14 @@
+{
+ "gate": [
+  "interp_04",
+  "interp_10",
+  "extrap_19"
+ ],
+ "fine": [
+  "extrap_06",
+  "extrap_07",
+  "extrap_08",
+  "far_08",
+  "far_09"
+ ]
+}

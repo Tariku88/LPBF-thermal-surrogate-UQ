@@ -1,0 +1,12 @@
+{
+ "n_cool": 651,
+ "n_melt": 70,
+ "err_cool": 2.69,
+ "errc_cool": 1.11,
+ "err_melt": -6.77,
+ "errc_melt": -2.06,
+ "s_cool_med": 1.34,
+ "ures_cool_med": 19.7,
+ "ures_melt_med": 946.7,
+ "abs_cool_med": 2.33
+}

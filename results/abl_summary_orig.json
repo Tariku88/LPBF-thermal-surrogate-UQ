@@ -1,0 +1,39 @@
+{
+ "shift": [
+  1.24,
+  3.41,
+  -0.77,
+  0.96,
+  -4.96
+ ],
+ "interp": {
+  "rel_l2_mean": 0.0231,
+  "rel_l2_max": 0.0357,
+  "rel_l2_pooled": 0.0221,
+  "rel_l2_corr_mean": 0.0207,
+  "mae": 2.239,
+  "mae_corr": 1.402,
+  "cool_mean_err": 1.59,
+  "cool_mean_err_corr": 0.27
+ },
+ "extrap": {
+  "rel_l2_mean": 0.0491,
+  "rel_l2_max": 0.1299,
+  "rel_l2_pooled": 0.059,
+  "rel_l2_corr_mean": 0.048,
+  "mae": 4.971,
+  "mae_corr": 4.21,
+  "cool_mean_err": 1.69,
+  "cool_mean_err_corr": 0.35
+ },
+ "far": {
+  "rel_l2_mean": 0.0893,
+  "rel_l2_max": 0.2429,
+  "rel_l2_pooled": 0.0865,
+  "rel_l2_corr_mean": 0.0886,
+  "mae": 6.483,
+  "mae_corr": 5.778,
+  "cool_mean_err": 1.8,
+  "cool_mean_err_corr": 0.44
+ }
+}

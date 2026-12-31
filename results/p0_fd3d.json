@@ -1,0 +1,11 @@
+{
+ "note": "Phase 0, nominal condition P=105 W, v=1000 mm/s, Goldak a/b/cf/cr = 0.05/0.11/0.05/0.16, t=1. GPU float32 on a SHARED GB10 (other users' jobs + 3D training running), so wall times are upper bounds. dx=0.02/0.01 rows transcribed verbatim from the run's printed JSON (the shared output file was later overwritten by the dx=0.005 run; script since fixed to write one file per dx). dx=0.005 row: p0_dx005_row.json.",
+ "rows": [
+  {"dx": 0.02, "cells": 364000, "steps": 2077, "wall_s": 2.6, "cell_updates_per_s_1e9": 0.289, "peak": 1742.8, "length": 0.42, "half_width": 0.06, "depth": 0.09,
+   "released_pinn": {"peak": 1722.0, "length": 0.38, "half_width": 0.06, "depth": 0.09, "rel_l2_vs_fd": 0.0753, "rel_l2_hot_vs_fd": 0.0769}},
+  {"dx": 0.01, "cells": 2884000, "steps": 8305, "wall_s": 99.8, "cell_updates_per_s_1e9": 0.24, "peak": 1727.9, "length": 0.37, "half_width": 0.06, "depth": 0.08,
+   "released_pinn": {"peak": 1732.2, "length": 0.36, "half_width": 0.06, "depth": 0.08, "rel_l2_vs_fd": 0.0304, "rel_l2_hot_vs_fd": 0.0232}},
+  {"dx": 0.005, "cells": 23072000, "steps": 33220, "wall_s": 3900.2, "cell_updates_per_s_1e9": 0.197, "peak": 1734.8, "length": 0.38, "half_width": 0.06, "depth": 0.085,
+   "released_pinn": {"peak": 1736.2, "length": 0.365, "half_width": 0.06, "depth": 0.085, "rel_l2_vs_fd": 0.0303, "rel_l2_hot_vs_fd": 0.0227}}
+ ]
+}

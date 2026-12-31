@@ -1,0 +1,1 @@
+{"dx": 0.005, "cells": 23072000, "steps": 33220, "wall_s": 3900.2, "cell_updates_per_s": 0.197, "peak": 1734.8, "length": 0.38, "half_width": 0.06, "depth": 0.085, "released_pinn": {"peak": 1736.2, "length": 0.365, "half_width": 0.06, "depth": 0.085, "rel_l2_vs_fd": 0.0303, "rel_l2_hot_vs_fd": 0.0227}}

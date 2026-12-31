@@ -1,0 +1,103 @@
+{
+ "n_tracks": 5,
+ "fd_dx0.01": {
+  "mae_width": 2.2,
+  "mae_depth": 2.0,
+  "maxabs_width": 6.0,
+  "maxabs_depth": 4.0,
+  "err_width": [
+   -2.0,
+   -1.0,
+   1.0,
+   -1.0,
+   -6.0
+  ],
+  "err_depth": [
+   1.0,
+   -3.0,
+   0.0,
+   2.0,
+   -4.0
+  ]
+ },
+ "released": {
+  "mae_width": 1.8,
+  "mae_depth": 1.8,
+  "maxabs_width": 5.0,
+  "maxabs_depth": 3.0,
+  "err_width": [
+   0.0,
+   1.0,
+   5.0,
+   1.0,
+   -2.0
+  ],
+  "err_depth": [
+   1.0,
+   -2.0,
+   0.0,
+   3.0,
+   -3.0
+  ]
+ },
+ "ens_mean": {
+  "mae_width": 3.8,
+  "mae_depth": 3.2,
+  "maxabs_width": 6.0,
+  "maxabs_depth": 5.0,
+  "err_width": [
+   -4.0,
+   -5.0,
+   -1.0,
+   -3.0,
+   -6.0
+  ],
+  "err_depth": [
+   -2.0,
+   -5.0,
+   -2.0,
+   2.0,
+   -5.0
+  ]
+ },
+ "bcc_mean": {
+  "mae_width": 3.8,
+  "mae_depth": 3.2,
+  "maxabs_width": 6.0,
+  "maxabs_depth": 5.0,
+  "err_width": [
+   -4.0,
+   -5.0,
+   -1.0,
+   -3.0,
+   -6.0
+  ],
+  "err_depth": [
+   -2.0,
+   -5.0,
+   -2.0,
+   2.0,
+   -5.0
+  ]
+ },
+ "ens_vs_fd": {
+  "mae_width": 2.0,
+  "mae_depth": 1.6
+ },
+ "band_contains_width": 4,
+ "band_contains_depth": 4,
+ "band_halfwidth_width": [
+  8.0,
+  7.0,
+  6.0,
+  5.0,
+  4.0
+ ],
+ "band_halfwidth_depth": [
+  5.5,
+  5.0,
+  5.5,
+  6.0,
+  3.5
+ ]
+}

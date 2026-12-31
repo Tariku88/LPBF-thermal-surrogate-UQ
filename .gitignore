@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+upstream/
+released3d/
+pylib/
+cache/
+warm3d/
+logs/
+paper_figures/
+paper_tables/

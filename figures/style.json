@@ -1,0 +1,33 @@
+{
+  "name": "figure style of the manuscript",
+  "layout": {
+    "text_width_pt": 468.33,
+    "column_width_pt": 468.33,
+    "columns": 1,
+    "body_pt": 10.0
+  },
+  "figures": {
+    "font": "Times New Roman",
+    "font_class": "either",
+    "size_pt": 7.0,
+    "min_size_pt": 6.0,
+    "sub_min_pt": 6.0,
+    "widths_mm": {
+      "single": 90,
+      "one_and_half": 140,
+      "double": 190
+    },
+    "min_dpi": {
+      "halftone": 300,
+      "combination": 500,
+      "line": 1000
+    },
+    "formats": [
+      "pdf",
+      "eps",
+      "tiff",
+      "jpeg"
+    ],
+    "min_line_pt": 0.25
+  }
+}

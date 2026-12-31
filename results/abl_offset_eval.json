@@ -1,0 +1,93 @@
+{
+ "train3d/ens_m0/model_state.pth": {
+  "regime_median": [
+   1.26,
+   5.38,
+   -0.71,
+   3.64,
+   -7.91
+  ],
+  "cool_mean_err": 1.78,
+  "mae": 3.21,
+  "rel_l2": 0.0372,
+  "n": 1372800
+ },
+ "train3d/ens_m0/ckpt_adam4000.pth": {
+  "regime_median": [
+   2.39,
+   24.19,
+   79.93,
+   -27.47,
+   -119.93
+  ],
+  "cool_mean_err": 31.66,
+  "mae": 36.86,
+  "rel_l2": 0.2723,
+  "n": 1372800
+ },
+ "released3d/model_state.pth": {
+  "regime_median": [
+   0.16,
+   0.25,
+   -4.86,
+   -13.24,
+   4.11
+  ],
+  "cool_mean_err": 0.23,
+  "mae": 1.86,
+  "rel_l2": 0.0337,
+  "n": 1372800
+ },
+ "train3d/abl_f1e4_m0/model_state.pth": {
+  "regime_median": [
+   1.9,
+   7.22,
+   -0.41,
+   -1.19,
+   -14.56
+  ],
+  "cool_mean_err": 3.04,
+  "mae": 5.42,
+  "rel_l2": 0.062,
+  "n": 1372800
+ },
+ "train3d/abl_f1e4_m1/model_state.pth": {
+  "regime_median": [
+   1.22,
+   4.63,
+   -1.24,
+   -2.27,
+   -9.28
+  ],
+  "cool_mean_err": 1.54,
+  "mae": 3.28,
+  "rel_l2": 0.0453,
+  "n": 1372800
+ },
+ "train3d/abl_f1e4_m2/model_state.pth": {
+  "regime_median": [
+   0.9,
+   5.11,
+   -0.44,
+   3.83,
+   -4.71
+  ],
+  "cool_mean_err": 1.47,
+  "mae": 2.82,
+  "rel_l2": 0.0395,
+  "n": 1372800
+ },
+ "train3d/abl_f1e4_m3/model_state.pth": {
+  "regime_median": [
+   1.25,
+   6.66,
+   -2.31,
+   -0.43,
+   -14.06
+  ],
+  "cool_mean_err": 2.05,
+  "mae": 4.06,
+  "rel_l2": 0.053,
+  "n": 1372800
+ }
+}

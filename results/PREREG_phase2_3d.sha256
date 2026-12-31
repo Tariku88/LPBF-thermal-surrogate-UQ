@@ -1,0 +1,4 @@
+2927d8bfa732f77929e440015bb28814366d41736bce64d1cead7147c4e50aa5 *PREREG_phase2_3d.md
+4771587794916d9b4b45dd8464009c0e994538b9d52c20406eeb6439c65abae0 *configs/conditions_3d.json
+cfb8e29e179188463d87ddbf06df922cec108d78b179de0da63494e7db3eac84 *src/riuq3d/conditions_3d.py
+frozen 2026-12-22 08:57:13 +0300 before any test-condition FD reference or network evaluation
