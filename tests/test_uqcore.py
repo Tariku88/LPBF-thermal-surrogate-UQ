@@ -1,9 +1,10 @@
 """Self-tests for riuq3d.uqcore.
 
 Two jobs:
-  (a) REGRESSION -- prove the paper-4 edits changed nothing for the ten
-      variants paper 3 published. This is checked against paper 3's own
-      uqcore.py, loaded side by side, and must match bit-for-bit.
+  (a) REGRESSION -- prove the edits changed nothing for the ten variants of
+      the earlier two-dimensional study. This is checked against that study's
+      own uqcore.py, loaded side by side, and must match bit-for-bit. Set
+      UQCORE_2D to its path to run this check; it is skipped otherwise.
   (b) NEW BEHAVIOUR -- the ensemble-free variant `res_only`, the single-network
       code path, and the grid-endpoint guard.
 
@@ -21,9 +22,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, "..", "src", "riuq3d"))
 import uqcore as U                                              # noqa: E402
 
-# Paper 3's frozen core, loaded under a distinct module name for comparison.
-PAPER3 = os.path.normpath(os.path.join(
-    HERE, "..", "..", "..", "Second paper", "residual-uq", "src", "riuq", "uqcore.py"))
+# Frozen core of the earlier two-dimensional study, loaded under a distinct module name.
+CORE2D = os.environ.get("UQCORE_2D", "")
 
 UMAX = 3000.0
 PASS, FAIL, SKIP = [], [], []
@@ -39,10 +39,10 @@ def skip(name, why):
     print("  skip " + name + "  " + why)
 
 
-def load_paper3():
-    if not os.path.exists(PAPER3):
+def load_core2d():
+    if not CORE2D or not os.path.exists(CORE2D):
         return None
-    spec = importlib.util.spec_from_file_location("uqcore_paper3", PAPER3)
+    spec = importlib.util.spec_from_file_location("uqcore_2d", CORE2D)
     mod = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(mod)
     return mod
@@ -63,7 +63,7 @@ def synth_res_truth(n=6000, seed=0, beta_r=4.0):
     """Field where the RESIDUAL ALONE is the true difficulty signal.
 
     The ensemble spread is deliberately pure noise, uncorrelated with the error.
-    This is the regime paper 3 identified -- well-converged members agreeing
+    This is the regime the two-dimensional study identified -- well-converged members agreeing
     while remaining wrong -- pushed to its limit, and the one in which an
     ensemble-free estimator should win outright.
     """
@@ -77,14 +77,14 @@ def synth_res_truth(n=6000, seed=0, beta_r=4.0):
 
 
 # ------------------------------------------------------------------ [1]
-print("\n[1] REGRESSION: paper-4 edits are a no-op for paper 3's ten variants")
-P3 = load_paper3()
+print("\n[1] REGRESSION: the edits are a no-op for the ten two-dimensional variants")
+P3 = load_core2d()
 if P3 is None:
-    skip("paper-3 parity", "paper 3's uqcore.py not found at %s" % PAPER3)
+    skip("two-dimensional parity", "UQCORE_2D not set or not found")
 else:
     cal3, evl3 = synth(6000, seed=1), synth(6000, seed=2)
     shared = tuple(P3.GAUSS_VARIANTS) + tuple(P3.CONF_VARIANTS)
-    check("paper 3 exposes 10 variants", len(shared) == 10, "got %d" % len(shared))
+    check("two-dimensional core exposes 10 variants", len(shared) == 10, "got %d" % len(shared))
 
     with warnings.catch_warnings():
         warnings.simplefilter("ignore", RuntimeWarning)
