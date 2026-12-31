@@ -1,0 +1,65 @@
+{
+  "title": "Shared ensemble offsets and calibrated intervals for a three-dimensional thermal surrogate of laser-based powder bed fusion of metals: code, pre-registrations and data",
+  "upload_type": "software",
+  "description": "<p>Code, pre-registration records, finite-difference reference fields, trained networks and result files for the article \"Shared ensemble offsets and calibrated intervals for a three-dimensional thermal surrogate of laser-based powder bed fusion of metals\". The repository contains the finite-difference solver, the training and evaluation scripts, the condition sets of both studies, the hashed pre-registration plans, the eight trained ensemble members and the scripts that regenerate every table and figure of the article from the result files.</p><p>Code is released under the MIT licence; data and result files (refs3d/, train3d/, results/, configs/ and the PREREG_*.md files) under CC BY 4.0. The network code and released weights of Tang et al. (2024) are not copied; setup_upstream.sh fetches them from their own repository at a fixed commit.</p>",
+  "creators": [
+    {
+      "name": "Tamir, Tariku Sinshaw",
+      "affiliation": "Interdisciplinary Research Center for Intelligent Manufacturing and Robotics, King Fahd University of Petroleum and Minerals",
+      "orcid": "0000-0003-3700-928X"
+    },
+    {
+      "name": "Akhtar, Syed Sohail",
+      "affiliation": "King Fahd University of Petroleum and Minerals"
+    },
+    {
+      "name": "Arif, Abul Fazal Muhammad",
+      "affiliation": "King Fahd University of Petroleum and Minerals"
+    },
+    {
+      "name": "Nouioua, Mourad",
+      "affiliation": "Interdisciplinary Research Center for Intelligent Manufacturing and Robotics, King Fahd University of Petroleum and Minerals"
+    },
+    {
+      "name": "Parameswarappa, Pavan Kumar Mathur",
+      "affiliation": "Interdisciplinary Research Center for Intelligent Manufacturing and Robotics, King Fahd University of Petroleum and Minerals"
+    },
+    {
+      "name": "Lone, Aazim Shafi",
+      "affiliation": "Interdisciplinary Research Center for Intelligent Manufacturing and Robotics, King Fahd University of Petroleum and Minerals"
+    },
+    {
+      "name": "Shen, Zhen",
+      "affiliation": "State Key Laboratory of Multimodal Artificial Intelligence Systems, Institute of Automation, Chinese Academy of Sciences"
+    },
+    {
+      "name": "Xiong, Gang",
+      "affiliation": "State Key Laboratory of Multimodal Artificial Intelligence Systems, Institute of Automation, Chinese Academy of Sciences"
+    }
+  ],
+  "keywords": [
+    "uncertainty quantification",
+    "physics-informed neural networks",
+    "conformal prediction",
+    "deep ensembles",
+    "powder bed fusion",
+    "pre-registration",
+    "bias correction"
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "language": "eng",
+  "notes": "Funded by the Deanship of Research, King Fahd University of Petroleum and Minerals, Project IN26106.",
+  "related_identifiers": [
+    {
+      "identifier": "10.1016/j.addma.2024.104574",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://github.com/HighTempIntegrity/JianTang-PINNs-CA",
+      "relation": "references",
+      "scheme": "url"
+    }
+  ]
+}
